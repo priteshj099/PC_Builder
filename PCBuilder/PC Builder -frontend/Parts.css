@@ -1,0 +1,137 @@
+body{
+    background-color: #594157;
+}
+.main{
+    display: grid;
+    grid-template-rows: 0.4fr 8fr 1fr;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+*{
+    margin: 0%;
+    background-color: #BEE7E8;
+}
+.header{
+    background-color: #BEE7E8;
+    gap: 2px;
+    margin-left: 2px;
+    margin-right: 2px;
+    margin-bottom: 50px;
+}
+.head1{
+    display: grid;
+    grid-template-columns: 1.4fr 4fr 1fr 1fr 1fr;
+    background-color: #BEE7E8;
+    gap: 2px;
+}
+.logo{
+    background-color: #594157;
+    display: flex;
+    align-items: center;
+}
+
+#logoimage{
+    height: 64px;
+    width: 64px;
+}
+
+#logotext{
+    font-size: 37px;
+    background-color: #594157;
+    color: #BEE7E8;
+    text-align: center;
+}
+
+.head1mid{
+    background-color: #594157;
+}
+.login{
+    background-color: #594157;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#SignIntext{
+    text-align: center;
+    font-size: 20px;
+    background-color: #594157;
+    color: #BEE7E8;
+}
+#SignIntext:hover{
+    text-align: center;
+    font-size: 20px;
+    background-color: #594157;
+    color: #BEE7E8;
+    text-decoration: underline;
+}
+#carttext:hover{
+    text-align: center;
+    font-size: 20px;
+    background-color: #594157;
+    color: #BEE7E8;
+    text-decoration: underline;
+}
+.cart{
+    background-color: #594157;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#carttext{
+    text-align: center;
+    font-size: 20px;
+    background-color: #594157;
+    color: #BEE7E8;
+}
+
+.mode{
+    background-color: #594157;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#modebutton{
+    text-align: center;
+    font-size: 20px;
+    background-color: #594157;
+    color: #BEE7E8;
+    border-radius: 10px;
+    height: 40px;
+    width: 80px;
+}
+
+.product{
+    border-radius: 20px;
+    background-color: #594157;
+    display: grid;
+    grid-template-columns: 6fr 1fr;
+    height: auto;
+    overflow: hidden;
+    width: 860px;
+}
+
+.productdiv{
+    background-color: #594157;
+    padding: 10px;
+    width: 800px;
+    display: flex;
+    justify-content: left;
+    margin-left: 30px;
+    border-radius: 15px;
+    height: 60px;
+}
+
+.productname{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background-color: #594157;
+}
+
+.adddiv{
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    padding: 0 15px;
+}

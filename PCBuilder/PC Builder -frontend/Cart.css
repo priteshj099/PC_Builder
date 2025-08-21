@@ -1,0 +1,36 @@
+*{
+        background-color: #594157;
+}
+
+#getTotal{
+    color: aquamarine;
+    font-weight: 600;
+    font-size: xx-large;
+}
+
+.floating-button {
+  position: fixed;
+  bottom: 20px;     /* Distance from bottom */
+  right: 20px;      /* Distance from right */
+  background-color: #ff5733; /* Button color */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+  z-index: 1000; /* Stay above other content */
+  border-style: solid;
+  border-color: white;
+}
+
+.floating-button:hover {
+  background-color: #e14e2d;
+  transform: scale(1.05);
+}
+
+p{
+    background-color: #ff5733;
+}

@@ -1,0 +1,126 @@
+*{
+    margin: 0%;
+    background-color: #BEE7E8;
+}
+body{
+    display: flex;
+    flex-direction: row;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.image{
+    border-radius: 25px;
+
+}
+
+.outbox{
+    display: grid;
+    grid-template-rows: 2fr 1fr 0.5fr 6fr;
+    width: 400px;;
+}
+.formbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 600px;
+    padding: 50px;
+}
+.heading{
+    text-align: center;color: #726DA8;
+    font-weight: bold;
+    font-size: 50px;
+    height: 30px;
+}
+.subheading{
+    text-align: center;
+    font-size: small;
+    color: grey;
+}
+.username{
+    height: 50px;
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.password{
+    height: 50px;
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+#username{
+    width: 285px;
+    height: 30px;
+    padding: 5px;
+    padding-left: 15px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+    background-color: white;
+    border-color: #726DA8;
+    border-style: solid;
+}
+
+#password{
+    width: 285px;
+    height: 30px;
+    letter-spacing: 1px;
+    padding: 5px;
+    padding-left: 15px;
+    border-radius: 8px;
+    background-color: white;
+    border-color: #726DA8;
+    border-style: solid;
+}
+
+#confirmpassword{
+    width: 285px;
+    height: 30px;
+    letter-spacing: 1px;
+    padding: 5px;
+    padding-left: 15px;
+    border-radius: 8px;
+    background-color: white;
+    border-color: #726DA8;
+    border-style: solid;
+    margin-bottom: 30px;
+}
+
+.loginbutton{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+
+.login:hover{
+    color: #726DA8;
+    background-color: #A0D2DB;
+}
+.logindiv{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-bottom: 20px;
+}
+
+.login{
+    width: 150px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 8px;
+    color: rgba(255, 253, 253, 0.951);
+    background-color: #726DA8;
+    text-align: center;
+    border-color: #726DA8;
+    border-style: solid;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+#signup:hover{
+    color: #A0D2DB;
+}
